@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Find your next favourite at Kash & Papers: a little corner for curious minds and good stories.">
+  <title>Kash & Papers — Books for the in-between moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement"><span>Thoughtful stories, delivered to your door</span><span>Free shipping on orders over Rs 4,000</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Kash & Papers home"><span class="brand-mark">k.</span><span class="brand-name">Kash <i>&</i> Papers<small>THE BOOKSHOP FOR CURIOUS MINDS</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#collection">The collection</a><a href="#story">Our little story</a><a href="#newsletter">Book notes</a></nav>
+    <a class="bag-link" href="#collection" aria-label="Shopping bag"><span>Bag</span><span class="bag-count" id="bag-count">0</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="spark">✳</span> Your next good read is here</div><h1>For the stories<br>that <em>stay</em> with you.</h1><p>A thoughtfully gathered collection of books to make you feel more, think deeper and turn just one more page.</p><a class="button button-dark" href="#collection">Find your next read <span>↗</span></a><div class="hero-proof"><div class="tiny-avatars"><span>H</span><span>S</span><span>A</span></div><span>A favourite little shop for <strong>800+ readers</strong></span></div></div>
+      <div class="hero-art" aria-label="A warm, sunlit nook with a stack of books"><div class="art-note"><span>THE SLOW<br>AFTERNOON<br>READING CLUB</span><i>✳</i></div><div class="sun"></div><div class="plant"><i></i><i></i><i></i><i></i><i></i></div><div class="shelf"></div><div class="book-stack"><div class="big-book"><span>THE<br>ART OF<br>NOTICING</span></div><div class="second-book"><span>small things<br>matter</span></div><div class="third-book"></div></div><div class="vase"><div class="vase-flower">✳</div></div><div class="art-caption">A good book. A little time. <span>That’s enough.</span></div></div>
+      <div class="hero-side">EST. 2024 <span>•</span> PESHAWAR, PK</div>
+    </section>
+    <section class="trust-row" aria-label="Our promise"><div><span class="trust-icon">✳</span> Handpicked with care</div><div><span class="trust-icon">↗</span> Stories worth keeping</div><div><span class="trust-icon">♡</span> Packed with a little love</div></section>
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading"><div><div class="eyebrow">A shelf worth wandering</div><h2>Find your <em>next</em> favourite.</h2></div><p>From the page-turners to the quietly profound — here are a few stories we think you’ll love.</p></div>
+      <div class="collection-controls"><div class="filters" id="filters"><button class="filter active" data-genre="all">All books</button><button class="filter" data-genre="Fiction">Fiction</button><button class="filter" data-genre="Self-help">Self growth</button><button class="filter" data-genre="Poetry">Poetry</button></div><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Find a title or author…" aria-label="Search books"></label></div>
+      <div class="book-grid" id="book-grid" aria-live="polite"><div class="loading-card">Gathering good stories <span>✳</span></div></div>
+      <div class="empty-state" id="empty-state" hidden><span>✳</span><h3>No pages found just yet.</h3><p>Try another title or browse all our books.</p><button class="button button-dark" id="reset-search">Show all books</button></div>
+      <div class="collection-footer"><span id="book-count">A little something for every kind of reader.</span><a href="#collection" class="text-link">Every good story deserves a look <span>↗</span></a></div>
+    </section>
+    <section class="quote-band" id="story"><span class="quote-mark">“</span><blockquote>Somewhere, something incredible<br>is waiting to be known.</blockquote><span class="quote-credit">CARL SAGAN &nbsp;·&nbsp; A REMINDER TO STAY CURIOUS</span><div class="quote-decoration">✳</div></section>
+    <section class="newsletter section-wrap" id="newsletter"><div class="newsletter-star">✳</div><div><div class="eyebrow">A note from our shelf</div><h2>Good books.<br><em>Good company.</em></h2></div><div class="newsletter-right"><p>A little bookish inspiration, new favourites and quiet reading recommendations — delivered thoughtfully, never too often.</p><form id="newsletter-form"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe">Join us <span>↗</span></button></form><small id="newsletter-message">No noise. Just good things to read.</small></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">k.</span><span class="brand-name">Kash <i>&</i> Papers<small>THE BOOKSHOP FOR CURIOUS MINDS</small></span></a><span>Made for readers, in Peshawar with love.</span><a href="/api/health">A little behind the scenes ↗</a><span>© 2026 Kash & Papers</span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
