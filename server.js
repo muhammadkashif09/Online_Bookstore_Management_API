@@ -5,6 +5,23 @@ const mongoose = require('mongoose');
 const booksRouter = require('./routes/books');
 
 const app = express();
+let databaseConnection;
+
+async function ensureDatabase(req, res, next) {
+  if (mongoose.connection.readyState === 1 || !process.env.MONGODB_URI) return next();
+  try {
+    if (!databaseConnection) {
+      databaseConnection = mongoose.connect(process.env.MONGODB_URI, { serverSelectionTimeoutMS: 8000 })
+        .catch((error) => { databaseConnection = null; throw error; });
+    }
+    await databaseConnection;
+    next();
+  } catch (error) {
+    console.error(`MongoDB request connection failed: ${error.message}`);
+    res.status(503).json({ success: false, message: 'The book database is unavailable. Check MONGODB_URI and Atlas network access.' });
+  }
+}
+
 app.disable('x-powered-by');
 app.use(express.json({ limit: '100kb' }));
 app.use(express.urlencoded({ extended: false }));
@@ -13,8 +30,8 @@ app.use((req, res, next) => {
   next();
 });
 app.use(express.static(path.join(__dirname, 'public')));
-app.use('/api/books', booksRouter);
-app.get('/api/health', (req, res) => res.json({ success: true, service: 'Kash & Papers API', database: mongoose.connection.readyState === 1 ? 'connected' : 'disconnected' }));
+app.use('/api/books', ensureDatabase, booksRouter);
+app.get('/api/health', ensureDatabase, (req, res) => res.json({ success: true, service: 'Kash & Papers API', database: mongoose.connection.readyState === 1 ? 'connected' : 'disconnected' }));
 app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 app.use('/api', (req, res) => res.status(404).json({ success: false, message: `API route ${req.method} ${req.originalUrl} was not found.` }));
 app.use((req, res) => res.status(404).sendFile(path.join(__dirname, 'public', 'index.html')));
@@ -38,4 +55,4 @@ async function start() {
 }
 
 if (require.main === module) start();
-module.exports = { app, start };
+module.exports = app;
