@@ -1,0 +1,40 @@
+:root{--paper:#f3f6fb;--ink:#101827;--muted:#687386;--green:#152b49;--orange:#3975b9;--line:#dce4ef;--cream:#e7edf6}
+.announcement{background:#101827;color:#f3f6fb}
+.announcement span+span:before,.brand-name i,.eyebrow,.spark,.trust-icon,.text-link span,.newsletter form button span,.hero-side span{color:#3975b9}
+.brand-mark{background:#152b49;color:#f4f7fc}
+.desktop-nav{color:#4d596b}
+.bag-count{background:#e4ebf5;color:#152b49}
+.button-dark{background:#152b49}
+.button-dark:hover{background:#234d7d}
+.hero-art{background:#d9e4f2}
+.hero-art:before{background:linear-gradient(130deg,#bccde3 0,#d7e2f0 46%,#eef3f9 100%)}
+.sun{background:#bfd6f2}
+.shelf{background:#566b87;box-shadow:0 7px 10px #2739512b}
+.big-book{background:linear-gradient(90deg,#111b2a,#223955 9%,#2d4d72 11%,#17273c);box-shadow:12px 14px 25px #11182738}
+.big-book:after{border-color:#c8d8ed70}
+.second-book{background:#3e638d;color:#f3f6fb}
+.third-book{background:#8198b5}
+.plant i{background:#526d76}
+.vase{background:#4d6b88;box-shadow:8px 8px 15px #202d4030}
+.vase:before{background:#344e69}
+.vase-flower{color:#3975b9}
+.art-note{color:#193b61}
+.art-caption{color:#1a2b40}
+.art-caption span{color:#3975b9}
+.trust-row{color:#4c5b70}
+.filter{color:#657188}
+.filter.active{border-color:#3975b9;color:#101827}
+.search-box{color:#51647c}
+.search-box input{color:#101827}
+.book-art:before,.book-art:after{border-color:#fff9}
+.book-cover{color:#f6f8fc;box-shadow:8px 12px 20px #11182735}
+.book-cover:after{border-color:#ffffff66}
+.book-label{background:#f3f6fbeF;color:#244a79}
+.book-genre{color:#687386}
+.quote-band{background:#101827;color:#f3f6fb}
+.quote-mark{color:#75a5d7}
+.quote-credit{color:#afbdd0}
+.newsletter-star{border-color:#ccd8e7;color:#3975b9}
+.newsletter input{color:#101827}
+.newsletter form{border-color:#9eacc0}
+.site-footer{color:#687386;border-color:#dce4ef}

@@ -1,8 +1,8 @@
 const palettes = [
-  { bg: '#e5ddd0', deep: '#526352' }, { bg: '#e8d5c7', deep: '#a85e47' },
-  { bg: '#d9e0d2', deep: '#687750' }, { bg: '#e9dabb', deep: '#9a7141' },
-  { bg: '#d8d9e3', deep: '#4e5677' }, { bg: '#ebd8d7', deep: '#925c65' },
-  { bg: '#dfdccb', deep: '#6e7251' }, { bg: '#e6d9c7', deep: '#6e574b' }
+  { bg: '#dce8f6', deep: '#244a79' }, { bg: '#e2e7f0', deep: '#243248' },
+  { bg: '#d7e6ee', deep: '#315d76' }, { bg: '#e1e6f3', deep: '#444f82' },
+  { bg: '#d8e2f0', deep: '#263b61' }, { bg: '#e0e8eb', deep: '#3b5968' },
+  { bg: '#dbe3ee', deep: '#344863' }, { bg: '#e5e9f0', deep: '#4a5364' }
 ];
 const sampleBooks = [
   { _id:'sample-1', title:'The Midnight Library', author:'Matt Haig', genre:'Fiction', price:2850, featured:true, description:'Between life and death there is a library, and within that library, the shelves go on forever.' },
